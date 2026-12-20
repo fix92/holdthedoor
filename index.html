@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hold The Door</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg id="scene" viewBox="222 32 556 690" preserveAspectRatio="xMidYMid meet">
+    <defs>
+      <clipPath id="doorway"><rect x="250" y="60" width="500" height="640"/></clipPath>
+      <radialGradient id="glow"><stop offset="0" stop-color="#fffbe8" stop-opacity=".7"/><stop offset="1" stop-color="#fbffe8" stop-opacity="0"/></radialGradient>
+    </defs>
+
+    <g clip-path="url(#doorway)">
+      <g id="hall-details"></g>
+      <g id="stranger-far"></g>
+    </g>
+
+    <path fill-rule="evenodd" fill="#a9c1d1" stroke="#3b3037" stroke-width="3"
+          d="M-2000,-2000 H3000 V700 H-2000 Z M250,60 H750 V700 H250 Z"/>
+    <rect x="-2000" y="700" width="5000" height="2000" fill="#d9b48f" stroke="#3b3037" stroke-width="3"/>
+    <path d="M238,700 V48 H762 V700" fill="none" stroke="#3b3037" stroke-width="32" stroke-linejoin="round"/>
+    <path d="M238,700 V48 H762 V700" fill="none" stroke="#7488ad" stroke-width="24" stroke-linejoin="round"/>
+
+    <g id="door">
+      <polygon id="door-outline" fill="none" stroke="#3b3037" stroke-width="34" stroke-linejoin="round"/>
+      <polygon id="door-panel" fill="rgba(200,235,245,.25)" stroke="#8fa3c7" stroke-width="26" stroke-linejoin="round"/>
+      <line id="door-bar-outline" stroke="#3b3037" stroke-width="18" stroke-linecap="round"/>
+      <line id="door-bar" stroke="#f2c14e" stroke-width="11" stroke-linecap="round"/>
+    </g>
+
+    <g id="stranger-near"></g>
+
+    <g id="hand">
+      <line id="arm-outline" stroke="#3b3037" stroke-width="130" stroke-linecap="round"/>
+      <line id="arm" stroke="#8b9bd6" stroke-width="120" stroke-linecap="round"/>
+      <g id="palm" fill="#f2c49b" stroke="#3b3037" stroke-width="5">
+        <rect x="-54" y="-112" width="25" height="88" rx="12"/>
+        <rect x="-25" y="-128" width="25" height="100" rx="12"/>
+        <rect x="4" y="-122" width="25" height="96" rx="12"/>
+        <rect x="33" y="-100" width="23" height="76" rx="11"/>
+        <rect x="-100" y="-20" width="27" height="72" rx="13" transform="rotate(-38 -86 16)"/>
+        <rect x="-55" y="-40" width="110" height="105" rx="42"/>
+      </g>
+    </g>
+
+    <g id="bubble" display="none">
+      <rect id="bubble-box" y="-50" height="40" rx="14" fill="#fff" stroke="#3a3a3a" stroke-width="2"/>
+      <path d="M-8,-11 L0,2 L8,-11" fill="#fff" stroke="#3a3a3a" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="-9" y="-13" width="18" height="4" fill="#fff"/>
+      <text id="bubble-text" y="-23" text-anchor="middle"></text>
+    </g>
+  </svg>
+
+  <div id="judge-left" class="judge left"><svg viewBox="0 0 200 200"></svg><img alt=""><div class="judge-bubble"></div></div>
+  <div id="judge-right" class="judge right"><svg viewBox="0 0 200 200"></svg><img alt=""><div class="judge-bubble"></div></div>
+  <div id="hint">push to hold door</div>
+  <div id="counter"></div>
+  <script src="characters/characters.js"></script>
+  <script src="assets/assets.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
